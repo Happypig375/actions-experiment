@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T10:05:32.747970Z",
+  "source": "@thsottiaux",
+  "acquisition_mode": "unavailable",
+  "recovery_since": "2026-12-05T09:32:42.175941Z",
+  "backlog": false,
+  "coverage_complete": false,
+  "items": [],
+  "errors": [
+    "fxtwitter: HTTP Error 404: Not Found",
+    "rsshub-chyi: HTTP Error 403: Forbidden",
+    "rsshub-olivetint: HTTP Error 503: Service Unavailable",
+    "all Tibo feed mirrors failed"
+  ]
+}
