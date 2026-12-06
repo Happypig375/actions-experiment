@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-06T09:48:46.550386Z",
+  "source": "asc-community/AngouriMath",
+  "recovery_since": "2026-12-06T07:58:25.584233Z",
+  "backlog": false,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:48:03Z",
+      "id": 47634581950,
+      "title": "F# Test",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634581950"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:52Z",
+      "id": 47634581958,
+      "title": "Trimming & NativeAOT",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634581958"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:40Z",
+      "id": 47634581933,
+      "title": "Solution Build",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634581933"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:19Z",
+      "id": 47634582033,
+      "title": "C++ Build",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582033"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:18Z",
+      "id": 47634582027,
+      "title": "Interactive Test",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582027"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:12Z",
+      "id": 47634582029,
+      "title": "C++ Test",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582029"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:10Z",
+      "id": 47634582198,
+      "title": "F# Build",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582198"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:47:07Z",
+      "id": 47634582155,
+      "title": "Interactive Build",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582155"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:46:55Z",
+      "id": 47634582002,
+      "title": "C#/Kernel Build",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582002"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:46:36Z",
+      "id": 47634582044,
+      "title": "Integration Test",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582044"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:43:03Z",
+      "id": 47634582028,
+      "title": "Harnesses",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582028"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:43:03Z",
+      "id": 47634582005,
+      "title": "C# Test",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582005"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-06T09:42:58Z",
+      "id": 47634582097,
+      "title": "Kernel Benchmark",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "url": "https://github.com/ASC-Community/AngouriMath/actions/runs/47634582097"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-06T09:42:54Z",
+      "number": 2707,
+      "title": "A limit with real and imaginary parts both infinite takes the real part's infinity: i x + ln(x) at +oo is +oo, not +ooi",
+      "state": "closed",
+      "comments": 0,
+      "url": "https://github.com/ASC-Community/AngouriMath/issues/2707"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-06T09:42:52Z",
+      "sha": "a3f3b9ed140ed0d4ee456a1c557e1274012f99fe",
+      "title": "Compare the rates of a real and an imaginary infinity in a limit (#2730)",
+      "url": "https://github.com/ASC-Community/AngouriMath/commit/a3f3b9ed140ed0d4ee456a1c557e1274012f99fe"
+    },
+    {
+      "type": "pull_request",
+      "timestamp": "2026-12-06T09:42:52Z",
+      "number": 2730,
+      "title": "Compare the rates of a real and an imaginary infinity in a limit",
+      "state": "closed",
+      "merged_at": "2026-12-06T09:42:52Z",
+      "draft": false,
+      "url": "https://github.com/ASC-Community/AngouriMath/pull/2730"
+    }
+  ],
+  "errors": []
+}
