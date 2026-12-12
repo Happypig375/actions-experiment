@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "purpose": "Outage-aware recovery batches for Important Update Watch",
+  "generated_at": "2026-12-12T11:41:00.578768Z",
+  "fresh_for_seconds": 4500,
+  "has_backlog": true,
+  "has_incomplete_coverage": true,
+  "sources": [
+    {
+      "key": "nu",
+      "name": "bryanedds/Nu",
+      "view_path": "views/nu.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-12T11:33:09.135247Z",
+      "recovery_since": "2026-12-12T11:18:09.135247Z",
+      "gap_seconds": 471,
+      "backlog": false,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 0,
+      "errors": []
+    },
+    {
+      "key": "angourimath",
+      "name": "asc-community/AngouriMath",
+      "view_path": "views/angourimath.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-12T11:33:09.135247Z",
+      "recovery_since": "2026-12-12T11:18:09.135247Z",
+      "gap_seconds": 471,
+      "backlog": false,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 0,
+      "errors": []
+    },
+    {
+      "key": "reddit",
+      "name": "r/codex",
+      "view_path": "views/reddit.json",
+      "status": "error",
+      "previous_success_at": "2026-11-17T12:58:22.378725Z",
+      "recovery_since": "2026-12-05T11:41:00.578768Z",
+      "gap_seconds": 2155358,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": true,
+      "coverage_complete": false,
+      "candidate_count": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "key": "tibo",
+      "name": "@thsottiaux",
+      "view_path": "views/tibo.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-11T21:40:06.446010Z",
+      "recovery_since": "2026-12-11T21:25:06.446010Z",
+      "gap_seconds": 50454,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 2,
+      "errors": [],
+      "acquisition_mode": "fxtwitter"
+    },
+    {
+      "key": "codex_resets",
+      "name": "@codex_resets",
+      "view_path": "views/codex_resets.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-12T11:33:09.135247Z",
+      "recovery_since": "2026-12-12T11:18:09.135247Z",
+      "gap_seconds": 471,
+      "backlog": false,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 0,
+      "errors": []
+    }
+  ]
+}

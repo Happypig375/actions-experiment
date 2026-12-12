@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T11:41:00.578768Z",
+  "source": "@thsottiaux",
+  "acquisition_mode": "fxtwitter",
+  "recovery_since": "2026-12-11T21:25:06.446010Z",
+  "backlog": true,
+  "coverage_complete": true,
+  "items": [
+    {
+      "timestamp": "2026-12-12T06:17:00Z",
+      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\n\n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "source_handle": "@thsottiaux"
+    },
+    {
+      "timestamp": "2026-12-12T04:09:55Z",
+      "text": "Happy GPT-6.3 Astra day. Reset landed.\n\nMedia\n\nFun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder \ud83d\udc40 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "source_handle": "@thsottiaux"
+    }
+  ],
+  "errors": []
+}
