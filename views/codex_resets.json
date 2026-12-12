@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T04:32:33.995737Z",
+  "source": "@codex_resets",
+  "recovery_since": "2026-12-11T21:25:06.446010Z",
+  "backlog": true,
+  "coverage_complete": true,
+  "items": [
+    {
+      "type": "codex_reset_message",
+      "id": "codex_resets/88",
+      "timestamp": "2026-12-12T04:10:10Z",
+      "text": "\u2705 Codex reset confirmed\n\nHappy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "url": "https://t.me/codex_resets/88",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://t.co/OX5wriCWkq",
+        "https://x.com/i/status/2131602480362291341",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/88"
+      ]
+    }
+  ],
+  "errors": []
+}

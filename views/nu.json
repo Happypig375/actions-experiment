@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T04:32:33.995737Z",
+  "source": "bryanedds/Nu",
+  "recovery_since": "2026-12-11T21:25:06.446010Z",
+  "backlog": true,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-12T04:32:36Z",
+      "id": 48929517304,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "1a40198461e18ec31b78f3ab8e3940f0f7d232c7",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48929517304"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-12T04:28:59Z",
+      "id": 48928954591,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "42e161f78e12c8616ab82e26ec3f71143147a8a7",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48928954591"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-12T04:13:24Z",
+      "sha": "1a40198461e18ec31b78f3ab8e3940f0f7d232c7",
+      "title": "Removed water shader debug code.",
+      "url": "https://github.com/bryanedds/Nu/commit/1a40198461e18ec31b78f3ab8e3940f0f7d232c7"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-12T04:06:46Z",
+      "sha": "42e161f78e12c8616ab82e26ec3f71143147a8a7",
+      "title": "Environments track only a single Water entity.",
+      "url": "https://github.com/bryanedds/Nu/commit/42e161f78e12c8616ab82e26ec3f71143147a8a7"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-12T03:48:06Z",
+      "number": 1025,
+      "title": "Experiment with SatoriGC.",
+      "state": "open",
+      "comments": 20,
+      "url": "https://github.com/bryanedds/Nu/issues/1025"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-12T01:59:32Z",
+      "id": 48914369257,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "silly-gc-experiment",
+      "head_sha": "c65b2bd7103721d3b2cc823ccf627294051e5de8",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48914369257"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-12T01:11:18Z",
+      "id": 48908882433,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "1c7f8b709d1cb77396a6f5c84cc66007e7171fe1",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48908882433"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-12T00:52:00Z",
+      "sha": "1c7f8b709d1cb77396a6f5c84cc66007e7171fe1",
+      "title": "FIFO note.",
+      "url": "https://github.com/bryanedds/Nu/commit/1c7f8b709d1cb77396a6f5c84cc66007e7171fe1"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T23:57:40Z",
+      "id": 48899769410,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "398ae671ccded72151d8e33c082767d0a57a233f",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48899769410"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T23:40:02Z",
+      "sha": "398ae671ccded72151d8e33c082767d0a57a233f",
+      "title": "More accurate GC metrics.",
+      "url": "https://github.com/bryanedds/Nu/commit/398ae671ccded72151d8e33c082767d0a57a233f"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:55:59Z",
+      "id": 48890284597,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "1d189ede381db654cf21e40a1615f0918f83e75b",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48890284597"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:41:49Z",
+      "id": 48888346157,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "5bf1ec8865f562b783f1fc7398b5083623c28fb9",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48888346157"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:41:04Z",
+      "id": 48888119880,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "mfif-experiment",
+      "head_sha": "5bf1ec8865f562b783f1fc7398b5083623c28fb9",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48888119880"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T22:34:34Z",
+      "sha": "1d189ede381db654cf21e40a1615f0918f83e75b",
+      "title": "Configurable FramesInFlight constant.",
+      "url": "https://github.com/bryanedds/Nu/commit/1d189ede381db654cf21e40a1615f0918f83e75b"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T22:20:45Z",
+      "sha": "5bf1ec8865f562b783f1fc7398b5083623c28fb9",
+      "title": "Ripped out eager command buffer flushing since it's just a hindance to FIF now.",
+      "url": "https://github.com/bryanedds/Nu/commit/5bf1ec8865f562b783f1fc7398b5083623c28fb9"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:14:40Z",
+      "id": 48883348549,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "mfif-experiment",
+      "head_sha": "8d2e02e9cc65a0b0b31ded3d8188cca791027fea",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48883348549"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:09:25Z",
+      "id": 48882888447,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "d7d78d3691bc3e5f2deac3f604de78f3f5edab05",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48882888447"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T22:00:22Z",
+      "id": 48881715230,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "23f9be116a22b16ef0b729e6e7e8efee1a873079",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48881715230"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T21:54:20Z",
+      "id": 48880443585,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "de688e04ee5d79fd09e6263c3c110568e56f6c6f",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48880443585"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T21:48:48Z",
+      "sha": "8d2e02e9cc65a0b0b31ded3d8188cca791027fea",
+      "title": "Merge branch 'master' into mfif-experiment",
+      "url": "https://github.com/bryanedds/Nu/commit/8d2e02e9cc65a0b0b31ded3d8188cca791027fea"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T21:47:49Z",
+      "sha": "d7d78d3691bc3e5f2deac3f604de78f3f5edab05",
+      "title": "Additional guard against writing mips to compressed textures as well as log for such an eventuality.",
+      "url": "https://github.com/bryanedds/Nu/commit/d7d78d3691bc3e5f2deac3f604de78f3f5edab05"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T21:41:15Z",
+      "sha": "23f9be116a22b16ef0b729e6e7e8efee1a873079",
+      "title": "Texture type validation fixes.",
+      "url": "https://github.com/bryanedds/Nu/commit/23f9be116a22b16ef0b729e6e7e8efee1a873079"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-11T21:37:50Z",
+      "id": 48877329379,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "9516c67a072764ca6b2a255e658d5c994637e92b",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/48877329379"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T21:33:31Z",
+      "sha": "de688e04ee5d79fd09e6263c3c110568e56f6c6f",
+      "title": "Vulkan resource leak fix.",
+      "url": "https://github.com/bryanedds/Nu/commit/de688e04ee5d79fd09e6263c3c110568e56f6c6f"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-11T21:28:25Z",
+      "sha": "2b7fa49b86f23741495f0c698f5fa994fbd964d4",
+      "title": "Requiring independentBlend in vulkan.",
+      "url": "https://github.com/bryanedds/Nu/commit/2b7fa49b86f23741495f0c698f5fa994fbd964d4"
+    }
+  ],
+  "errors": []
+}
