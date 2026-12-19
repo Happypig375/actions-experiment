@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T08:42:14.411515Z",
+  "source": "r/codex",
+  "recovery_since": "2026-12-12T08:42:14.411515Z",
+  "backlog": true,
+  "coverage_complete": false,
+  "items": [],
+  "errors": [
+    "HTTP Error 404: Not Found"
+  ]
+}
