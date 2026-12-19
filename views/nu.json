@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T13:47:51.200700Z",
+  "source": "bryanedds/Nu",
+  "recovery_since": "2026-12-19T11:36:30.253349Z",
+  "backlog": false,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-19T13:41:22Z",
+      "id": 50492672725,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "5c580877065fe552d35645d4accc02444c08a34e",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/50492672725"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-19T13:23:24Z",
+      "sha": "5c580877065fe552d35645d4accc02444c08a34e",
+      "title": "Added back entity pre- and post-updates due to no longer needing to query entities from spatial tree.",
+      "url": "https://github.com/bryanedds/Nu/commit/5c580877065fe552d35645d4accc02444c08a34e"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-19T13:18:39Z",
+      "id": 50490198470,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "f429e7a6bf7f23aad188974cf7eb1a13b46a4ae2",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/50490198470"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-19T12:58:49Z",
+      "number": 1522,
+      "title": "Consider implementing an SSGI-specific, bespoke implementation of ReSTIR.",
+      "state": "open",
+      "comments": 1,
+      "url": "https://github.com/bryanedds/Nu/issues/1522"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-19T12:58:02Z",
+      "sha": "f429e7a6bf7f23aad188974cf7eb1a13b46a4ae2",
+      "title": "Fading out modification highlights on any editor operation.",
+      "url": "https://github.com/bryanedds/Nu/commit/f429e7a6bf7f23aad188974cf7eb1a13b46a4ae2"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-19T12:40:51Z",
+      "id": 50487078900,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "487ff27047561d6c70e591637a0907e5a502d1ad",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/50487078900"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-19T12:24:58Z",
+      "sha": "487ff27047561d6c70e591637a0907e5a502d1ad",
+      "title": "First Advance / Step highlighted in the Timeline.",
+      "url": "https://github.com/bryanedds/Nu/commit/487ff27047561d6c70e591637a0907e5a502d1ad"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-19T11:50:43Z",
+      "id": 50482482272,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "50d239603c80d1b2ece303381c891a58a4c9eca9",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/50482482272"
+    }
+  ],
+  "errors": []
+}
