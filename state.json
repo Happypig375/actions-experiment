@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "nu": {
+      "last_success_at": "2026-12-26T22:27:41.198426Z"
+    },
+    "angourimath": {
+      "last_success_at": "2026-12-26T22:27:41.198426Z"
+    },
+    "reddit": {
+      "last_success_at": "2026-11-17T12:58:22.378725Z"
+    },
+    "tibo": {
+      "last_success_at": "2026-12-26T20:01:13.763910Z"
+    },
+    "codex_resets": {
+      "last_success_at": "2026-12-26T22:27:41.198426Z"
+    }
+  },
+  "generated_at": "2026-12-26T22:27:41.198426Z"
+}
