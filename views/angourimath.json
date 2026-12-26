@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T20:01:13.763910Z",
+  "source": "asc-community/AngouriMath",
+  "recovery_since": "2026-12-26T18:24:33.403113Z",
+  "backlog": false,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T19:28:34Z",
+      "number": 2766,
+      "title": "When to proceed with v3?",
+      "state": "open",
+      "comments": 21,
+      "url": "https://github.com/ASC-Community/AngouriMath/issues/2766"
+    }
+  ],
+  "errors": []
+}

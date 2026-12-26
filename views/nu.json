@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T20:01:13.763910Z",
+  "source": "bryanedds/Nu",
+  "recovery_since": "2026-12-26T18:24:33.403113Z",
+  "backlog": false,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T19:55:57Z",
+      "number": 1534,
+      "title": "[Codex suggested optimization] Avoid resolving overrides for invisible indexed static surfaces",
+      "state": "open",
+      "comments": 1,
+      "url": "https://github.com/bryanedds/Nu/issues/1534"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:52:43Z",
+      "id": 51999995810,
+      "title": "CI",
+      "status": "in_progress",
+      "conclusion": null,
+      "head_branch": "master",
+      "head_sha": "67901b46007779628c72f217e21c8ef8f35d2041",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51999995810"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:52:23Z",
+      "sha": "67901b46007779628c72f217e21c8ef8f35d2041",
+      "title": "Enabled proper rendering of mirrored surfaces.",
+      "url": "https://github.com/bryanedds/Nu/commit/67901b46007779628c72f217e21c8ef8f35d2041"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:49:19Z",
+      "id": 51997427641,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "ae9e941bed0b5a40c64bdcc9abf6f8598d86e2ff",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51997427641"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:30:29Z",
+      "sha": "ae9e941bed0b5a40c64bdcc9abf6f8598d86e2ff",
+      "title": "Visual polish for TF.",
+      "url": "https://github.com/bryanedds/Nu/commit/ae9e941bed0b5a40c64bdcc9abf6f8598d86e2ff"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:30:24Z",
+      "id": 51994800574,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "fb6dc0536b3c49b40f7af87acfb93d2008273ba0",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51994800574"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:29:43Z",
+      "id": 51995103032,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "8168c90c1d2b0b3f72d49bfd5fe5dd0a3da85c4d",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51995103032"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:22:20Z",
+      "id": 51993750141,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "36e7dbe62829b5396025d80381ca9e8231c64cd4",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51993750141"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:22:09Z",
+      "sha": "b9429b11aa10fde9c3b98ab5d332a4d7c90d5aa4",
+      "title": "Minor code org.",
+      "url": "https://github.com/bryanedds/Nu/commit/b9429b11aa10fde9c3b98ab5d332a4d7c90d5aa4"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:11:15Z",
+      "sha": "8168c90c1d2b0b3f72d49bfd5fe5dd0a3da85c4d",
+      "title": "Christmas over.",
+      "url": "https://github.com/bryanedds/Nu/commit/8168c90c1d2b0b3f72d49bfd5fe5dd0a3da85c4d"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:08:43Z",
+      "sha": "fb6dc0536b3c49b40f7af87acfb93d2008273ba0",
+      "title": "Merge branch 'master' of https://github.com/bryanedds/Nu",
+      "url": "https://github.com/bryanedds/Nu/commit/fb6dc0536b3c49b40f7af87acfb93d2008273ba0"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:08:37Z",
+      "sha": "fa5af24dbd4801b2aa5ac23f816c406d49ebaa16",
+      "title": "Shader normal and scaled tangent fixes.",
+      "url": "https://github.com/bryanedds/Nu/commit/fa5af24dbd4801b2aa5ac23f816c406d49ebaa16"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:00:27Z",
+      "sha": "36e7dbe62829b5396025d80381ca9e8231c64cd4",
+      "title": "Fix Zombie Game demo download link in ReadMe",
+      "url": "https://github.com/bryanedds/Nu/commit/36e7dbe62829b5396025d80381ca9e8231c64cd4"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T18:57:11Z",
+      "number": 1537,
+      "title": "Consider pre-computed terrain normals and tangentPluses to simplify fragment shader.",
+      "state": "open",
+      "comments": 0,
+      "url": "https://github.com/bryanedds/Nu/issues/1537"
+    }
+  ],
+  "errors": []
+}
