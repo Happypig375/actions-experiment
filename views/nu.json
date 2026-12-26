@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T22:27:41.198426Z",
+  "source": "bryanedds/Nu",
+  "recovery_since": "2026-12-26T19:46:13.763910Z",
+  "backlog": true,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T21:26:30Z",
+      "id": 52008862960,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "dd5b6e83008879ebd80ac588780641d7d6a8ba3b",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/52008862960"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T21:15:08Z",
+      "id": 52007511493,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "8eb7ec53ec02ce67b8c7e37052f19b21e2727699",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/52007511493"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T21:10:01Z",
+      "number": 1540,
+      "title": "See if we can make ImGui globally treat Enter as combo box selection instead of it leaking through to the containing dialog.",
+      "state": "open",
+      "comments": 0,
+      "url": "https://github.com/bryanedds/Nu/issues/1540"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T21:07:52Z",
+      "sha": "dd5b6e83008879ebd80ac588780641d7d6a8ba3b",
+      "title": "Fix for unintended NRE from ImGui wrapper.",
+      "url": "https://github.com/bryanedds/Nu/commit/dd5b6e83008879ebd80ac588780641d7d6a8ba3b"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T20:55:57Z",
+      "sha": "8eb7ec53ec02ce67b8c7e37052f19b21e2727699",
+      "title": "Using cofactor instead of determinant since it's the more direct solution - https://www.forwardscattering.org/post/62",
+      "url": "https://github.com/bryanedds/Nu/commit/8eb7ec53ec02ce67b8c7e37052f19b21e2727699"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T20:50:14Z",
+      "number": 1539,
+      "title": "Clouds when seen at eye-level have rendering artifacts into the horizon due to insufficiently granular means of ray stepping.",
+      "state": "open",
+      "comments": 0,
+      "url": "https://github.com/bryanedds/Nu/issues/1539"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T20:42:36Z",
+      "id": 52003613042,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "zombie-game",
+      "head_sha": "a0979e0c9f48fe9dc1a8e0bc96b4b6059fc9e218",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/52003613042"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T20:12:24Z",
+      "number": 1538,
+      "title": "Do another foliage polish pass.",
+      "state": "open",
+      "comments": 0,
+      "url": "https://github.com/bryanedds/Nu/issues/1538"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T20:11:08Z",
+      "id": 51999995810,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "67901b46007779628c72f217e21c8ef8f35d2041",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51999995810"
+    },
+    {
+      "type": "issue",
+      "timestamp": "2026-12-26T19:55:57Z",
+      "number": 1534,
+      "title": "[Codex suggested optimization] Avoid resolving overrides for invisible indexed static surfaces",
+      "state": "open",
+      "comments": 1,
+      "url": "https://github.com/bryanedds/Nu/issues/1534"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2026-12-26T19:52:23Z",
+      "sha": "67901b46007779628c72f217e21c8ef8f35d2041",
+      "title": "Enabled proper rendering of mirrored surfaces.",
+      "url": "https://github.com/bryanedds/Nu/commit/67901b46007779628c72f217e21c8ef8f35d2041"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2026-12-26T19:49:19Z",
+      "id": 51997427641,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "ae9e941bed0b5a40c64bdcc9abf6f8598d86e2ff",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/51997427641"
+    }
+  ],
+  "errors": []
+}

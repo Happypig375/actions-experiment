@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "purpose": "Outage-aware recovery batches for Important Update Watch",
+  "generated_at": "2026-12-26T22:27:41.198426Z",
+  "fresh_for_seconds": 4500,
+  "has_backlog": true,
+  "has_incomplete_coverage": true,
+  "sources": [
+    {
+      "key": "nu",
+      "name": "bryanedds/Nu",
+      "view_path": "views/nu.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-26T20:01:13.763910Z",
+      "recovery_since": "2026-12-26T19:46:13.763910Z",
+      "gap_seconds": 8787,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 12,
+      "errors": []
+    },
+    {
+      "key": "angourimath",
+      "name": "asc-community/AngouriMath",
+      "view_path": "views/angourimath.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-26T20:01:13.763910Z",
+      "recovery_since": "2026-12-26T19:46:13.763910Z",
+      "gap_seconds": 8787,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 57,
+      "errors": []
+    },
+    {
+      "key": "reddit",
+      "name": "r/codex",
+      "view_path": "views/reddit.json",
+      "status": "error",
+      "previous_success_at": "2026-11-17T12:58:22.378725Z",
+      "recovery_since": "2026-12-19T22:27:41.198426Z",
+      "gap_seconds": 3403758,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": true,
+      "coverage_complete": false,
+      "candidate_count": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "key": "tibo",
+      "name": "@thsottiaux",
+      "view_path": "views/tibo.json",
+      "status": "error",
+      "previous_success_at": "2026-12-26T20:01:13.763910Z",
+      "recovery_since": "2026-12-26T19:46:13.763910Z",
+      "gap_seconds": 8787,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": false,
+      "candidate_count": 0,
+      "errors": [
+        "fxtwitter: HTTP Error 500: Internal Server Error",
+        "rsshub-chyi: HTTP Error 403: Forbidden",
+        "rsshub-olivetint: HTTP Error 503: Service Unavailable",
+        "all Tibo feed mirrors failed"
+      ],
+      "acquisition_mode": "unavailable"
+    },
+    {
+      "key": "codex_resets",
+      "name": "@codex_resets",
+      "view_path": "views/codex_resets.json",
+      "status": "ok",
+      "previous_success_at": "2026-12-26T20:01:13.763910Z",
+      "recovery_since": "2026-12-26T19:46:13.763910Z",
+      "gap_seconds": 8787,
+      "backlog": true,
+      "bootstrap": false,
+      "lookback_capped": false,
+      "coverage_complete": true,
+      "candidate_count": 0,
+      "errors": []
+    }
+  ]
+}

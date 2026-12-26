@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-26T22:27:41.198426Z",
+  "source": "@codex_resets",
+  "recovery_since": "2026-12-26T19:46:13.763910Z",
+  "backlog": true,
+  "coverage_complete": true,
+  "items": [],
+  "errors": []
+}
