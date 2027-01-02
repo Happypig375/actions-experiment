@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T10:24:04.562269Z",
+  "source": "@codex_resets",
+  "candidate_discovery_only": true,
+  "items": [
+    {
+      "id": "codex_resets/101",
+      "published_at": "2027-01-01T01:10:57+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nHappy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2138805135023165586",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/101"
+      ],
+      "url": "https://t.me/codex_resets/101"
+    },
+    {
+      "id": "codex_resets/100",
+      "published_at": "2026-12-31T04:13:46+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Jan 1, 08:00 UTC\n\nI want to say that we\u2019re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn\u2019t have to turn on notifications on X to understand whether you\u2019re going to bed tonight. I don\u2019t think that\u2019s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won\u2019t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2138488757401584019",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/100"
+      ],
+      "url": "https://t.me/codex_resets/100"
+    },
+    {
+      "id": "codex_resets/99",
+      "published_at": "2026-12-30T01:37:19+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nOK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2138086998787174865",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/99"
+      ],
+      "url": "https://t.me/codex_resets/99"
+    },
+    {
+      "id": "codex_resets/98",
+      "published_at": "2026-12-29T00:58:22+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 30, 08:00 UTC\n\n@mgeorgi We will reset again tomorrow - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://t.me/mgeorgi",
+        "https://x.com/i/status/2137714805922246766",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/98"
+      ],
+      "url": "https://t.me/codex_resets/98"
+    },
+    {
+      "id": "codex_resets/97",
+      "published_at": "2026-12-28T23:04:03+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 29, 00:00 UTC\n\nWe thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2137686038453649604",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/97"
+      ],
+      "url": "https://t.me/codex_resets/97"
+    },
+    {
+      "id": "codex_resets/96",
+      "published_at": "2026-12-28T00:05:10+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nAt 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice. - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2137339034355560897",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/96"
+      ],
+      "url": "https://t.me/codex_resets/96"
+    },
+    {
+      "id": "codex_resets/95",
+      "published_at": "2026-12-27T01:22:07+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 28, 00:00 UTC\n\nPlus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2136996009796317643",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/95"
+      ],
+      "url": "https://t.me/codex_resets/95"
+    },
+    {
+      "id": "codex_resets/94",
+      "published_at": "2026-12-27T01:20:41+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\n@YvonneL_YL Was stuck, got through - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://t.me/YvonneL_YL",
+        "https://x.com/i/status/2136995646716428709",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/94"
+      ],
+      "url": "https://t.me/codex_resets/94"
+    },
+    {
+      "id": "codex_resets/92",
+      "published_at": "2026-12-25T22:50:02+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nMostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2136595348420272529",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/92"
+      ],
+      "url": "https://t.me/codex_resets/92"
+    },
+    {
+      "id": "codex_resets/93",
+      "published_at": "2026-12-25T22:50:02+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 27, 00:00 UTC\n\nMostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2136595350093791633",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/93"
+      ],
+      "url": "https://t.me/codex_resets/93"
+    },
+    {
+      "id": "codex_resets/91",
+      "published_at": "2026-12-25T19:39:50+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 25, 21:00 UTC\n\nReset lands before 1pm PST today. Hope you have a fabulous day. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2136547478354735481",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/91"
+      ],
+      "url": "https://t.me/codex_resets/91"
+    },
+    {
+      "id": "codex_resets/90",
+      "published_at": "2026-12-19T22:21:24+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nBack to 100%. What will you do this weekend? - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2134413817102700910",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/90"
+      ],
+      "url": "https://t.me/codex_resets/90"
+    },
+    {
+      "id": "codex_resets/89",
+      "published_at": "2026-12-19T05:41:56+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 20, 00:00 UTC\n\nOK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2134162290643550648",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/89"
+      ],
+      "url": "https://t.me/codex_resets/89"
+    },
+    {
+      "id": "codex_resets/88",
+      "published_at": "2026-12-12T04:10:10+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nHappy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://t.co/OX5wriCWkq",
+        "https://x.com/i/status/2131602480362291341",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/88"
+      ],
+      "url": "https://t.me/codex_resets/88"
+    },
+    {
+      "id": "codex_resets/87",
+      "published_at": "2026-12-11T21:00:33+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 12, 04:00 UTC\n\nFun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder \ud83d\udc40\n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2131494362223644962",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/87"
+      ],
+      "url": "https://t.me/codex_resets/87"
+    },
+    {
+      "id": "codex_resets/86",
+      "published_at": "2026-12-03T07:47:30+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nMy dot just confirmed that the reset is done - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2128395682746609858",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/86"
+      ],
+      "url": "https://t.me/codex_resets/86"
+    },
+    {
+      "id": "codex_resets/85",
+      "published_at": "2026-12-02T04:44:31+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 3, 08:00 UTC\n\nTook a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2127987245214756947",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/85"
+      ],
+      "url": "https://t.me/codex_resets/85"
+    },
+    {
+      "id": "codex_resets/84",
+      "published_at": "2026-12-01T06:14:06+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected by Dec 2, 00:00 UTC\n\nGlobal reset tomorrow around 4pm PST. We're so back - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2127647401255018740",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/84"
+      ],
+      "url": "https://t.me/codex_resets/84"
+    },
+    {
+      "id": "codex_resets/83",
+      "published_at": "2026-11-26T07:26:30+00:00",
+      "kind_hint": "confirmed",
+      "text": "\u2705 Codex reset confirmed\n\nBanked reset is online - Tibo\n\nView on X \u00b7 Tracked by codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2125853687230668956",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/83"
+      ],
+      "url": "https://t.me/codex_resets/83"
+    },
+    {
+      "id": "codex_resets/82",
+      "published_at": "2026-11-26T02:50:24+00:00",
+      "kind_hint": "other",
+      "text": "\ud83d\uddd3\ufe0f Codex reset expected time to be announced\n\nWe made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users.\n\nWe\u2019ve fixed this now, so the same work will use more of your plan\u2019s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren\u2019t affected, and we won\u2019t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we\u2019ll be adding one banked reset for everyone on Go, Plus, Pro, and Business. - Tibo\n\nView on X \u00b7 Track the announced reset on codex-resets.com",
+      "links": [
+        "https://t.me/codex_resets",
+        "https://x.com/i/status/2125784199076384813",
+        "https://codex-resets.com/",
+        "https://t.me/codex_resets/82"
+      ],
+      "url": "https://t.me/codex_resets/82"
+    }
+  ],
+  "errors": []
+}
