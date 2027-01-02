@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-02T10:24:05.837786Z",
+  "source": "bryanedds/Nu",
+  "recovery_since": "2027-01-02T08:41:40.099768Z",
+  "backlog": false,
+  "coverage_complete": true,
+  "events": [
+    {
+      "type": "workflow_run",
+      "timestamp": "2027-01-02T10:05:25Z",
+      "id": 53280333756,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "1ea18240112d32eccf034fe0317b2aca00835049",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/53280333756"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2027-01-02T09:46:17Z",
+      "sha": "1ea18240112d32eccf034fe0317b2aca00835049",
+      "title": "Added late-plugged and unplugged gamepads.",
+      "url": "https://github.com/bryanedds/Nu/commit/1ea18240112d32eccf034fe0317b2aca00835049"
+    },
+    {
+      "type": "workflow_run",
+      "timestamp": "2027-01-02T09:29:50Z",
+      "id": 53276796058,
+      "title": "CI",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "master",
+      "head_sha": "d4ae0a36ec33196d9ace230465dff873dbae2bc4",
+      "url": "https://github.com/bryanedds/Nu/actions/runs/53276796058"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2027-01-02T09:05:21Z",
+      "sha": "d4ae0a36ec33196d9ace230465dff873dbae2bc4",
+      "title": "Merge branch 'master' of https://github.com/bryanedds/Nu",
+      "url": "https://github.com/bryanedds/Nu/commit/d4ae0a36ec33196d9ace230465dff873dbae2bc4"
+    },
+    {
+      "type": "commit",
+      "timestamp": "2027-01-02T09:03:45Z",
+      "sha": "89f2ef16e8efa65ad373b15d424d16dece788045",
+      "title": "Fixed crazy time bug where we invalidly use DateTimeOffset.MinValue.DateTime.",
+      "url": "https://github.com/bryanedds/Nu/commit/89f2ef16e8efa65ad373b15d424d16dece788045"
+    }
+  ],
+  "errors": []
+}
